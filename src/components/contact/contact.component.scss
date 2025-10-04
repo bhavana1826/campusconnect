@@ -1,0 +1,38 @@
+.contact {
+  padding: 40px;
+  background-color:lightcyan;
+  .contact-hero {
+    margin-bottom: 40px;
+  }
+  .contact-info {
+    margin-bottom: 50px;
+
+    h4 {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+  }
+  .contact-form {
+    max-width: 800px;
+    margin: 0 auto;
+
+    .form-control {
+      border-radius: 8px;
+      padding: 12px;
+    }
+.error{
+    color: red;
+}
+    button {
+      padding: 10px 30px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+  }
+  .map {
+    margin-top: 50px;
+    iframe {
+      border-radius: 12px;
+    }
+  }
+}

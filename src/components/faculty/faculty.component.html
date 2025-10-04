@@ -1,0 +1,17 @@
+<h2 class="faculty-title mt-3">Our Faculty</h2>
+<div class="faculty-list row">
+  <div class="col-3" *ngFor="let member of contentService.staticData?.faculty">
+    <div class="faculty-card mb-3">
+      <div class="faculty-img">
+        <img [src]="member.image" [alt]="member.name">
+      </div>
+      <div class="faculty-info">
+        <h3>{{ member.name }}</h3>
+        <p class="designation">{{ member.designation }}</p>
+        <p class="qualification">{{ member.qualification }}</p>
+        <p class="bio">{{ member.bio }}</p>
+        <span class="badge">{{ member.stream }}</span>
+      </div>
+    </div>
+  </div>
+</div>

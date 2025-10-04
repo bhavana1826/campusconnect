@@ -1,0 +1,27 @@
+<header class="header">
+<a routerLink="/" class="brand-link">
+<div class="brand-name container">
+<div class="logo-container">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+<path d="M22 10v6"></path>
+<path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+</svg>
+</div>
+<div class="text-part">
+<span class="title"><b>{{contentService.staticData?.brand?.name}}</b></span>
+<p class="tagline">{{contentService.staticData?.brand?.tagline}}</p>
+</div>
+</div>
+</a>
+<nav class="main-nav">
+<ul class="nav-list">
+<li *ngFor="let link of contentService.staticData?.navLinks">
+<a [routerLink]="link.path" class="nav-link">{{link.label}}</a>
+</li>
+<li *ngFor="let btn of contentService.staticData?.navButtons">
+<a [routerLink]="btn.path" class="btn-nav" [ngClass]="btn.type === 'contact' ? 'contact-btn' : 'apply-btn'">{{btn.label}}</a>
+</li>
+</ul>
+</nav>
+</header>

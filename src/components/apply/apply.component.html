@@ -1,0 +1,173 @@
+<div class="applynow-title">
+  <span>{{ contentService.staticData?.applynow?.title }}</span>
+</div>
+<div class="apply-now-section">
+  <img src="/applynow-backgroundimg.jpg" alt="Apply Now Background" class="background-img" />
+  <div class="header-left">
+    <div class="brand-name">
+      <div class="logo-container">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="white"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+          ></path>
+          <path d="M22 10v6"></path>
+          <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+        </svg>
+      </div>
+      <div class="text-part">
+        <span class="title"
+          ><b>{{ contentService.staticData?.brand?.name }}</b></span
+        >
+        <p class="tagline">{{ contentService.staticData?.brand?.tagline }}</p>
+      </div>
+    </div>
+  </div>
+  <div class="content-wrapper">
+    <div class="admission-note">
+      <h2>Admissions Open 2025</h2>
+      <p [innerHTML]=" contentService.staticData?.applynow?.description"></p>
+      <div class="placement-info">
+        <div class="card">
+          <p class="amount">₹61.99 Lacs</p>
+          <p class="note">Highest Placement<br>At Atlassian</p>
+        </div>
+        <div class="card">
+          <p class="amount">Ranked 48</p>
+          <p class="note">Amongst Top Universities<br>of India by NIRF 2025</p>
+        </div>
+      </div>
+    </div>
+    <div class="form-card">
+      <form action="#" #userForm="ngForm" (ngSubmit)="onClick(userForm)">
+        <div class="form-group">
+          <label for="from_name">Full Name</label>
+          <input
+            required
+            #username="ngModel"
+            ngModel
+            name="username"
+            type="text"
+            placeholder="Your Name"
+          />
+          <span class="error" *ngIf="!username.valid && userForm.touched">Enter valid name</span>
+        </div>
+        <div class="form-group">
+          <label for="from_email">Email</label>
+          <input
+            required
+            #email="ngModel"
+            ngModel
+            type="email"
+            placeholder="Your Email"
+            name="email"
+          />
+          <span class="error" *ngIf="!email.valid && userForm.touched">Enter valid email</span>
+        </div>
+        <div class="form-group">
+          <label for="state">State</label>
+          <select>
+            <option value="" disabled selected>Select your state</option>
+            <option>Andhra Pradesh</option>
+            <option>Telangana</option>
+            <option>Assam</option>
+            <option>Arunachal Pradesh</option>
+            <option>Bihar</option>
+            <option>Chhattisgarh</option>
+            <option>Gujarat</option>
+            <option>Goa</option>
+            <option>Himachal Pradesh</option>
+            <option>Haryana</option>
+            <option>Kerala</option>
+            <option>Karnataka</option>
+            <option>Jharkhand</option>
+            <option>Madhya Pradesh</option>
+            <option>Meghalaya</option>
+            <option>Maharashtra</option>
+            <option>Manipur</option>
+            <option>Odisha</option>
+            <option>Nagaland</option>
+            <option>Punjab</option>
+            <option>Rajasthan</option>
+            <option>Sikkim</option>
+            <option>Tamil Nadu</option>
+            <option>Tripura</option>
+            <option>West Bengal</option>
+            <option>Uttar Pradesh</option>
+            <option>Uttarakhand</option>
+            <option>Mizoram</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="city">City</label>
+          <select>
+            <option value="" disabled selected>Select your city</option>
+            <option>Dehradun</option>
+            <option>Haridwar</option>
+            <option>Hyderabad</option>
+            <option>Dispur</option>
+            <option>Itanagar</option>
+            <option>Patna</option>
+            <option>Raipur</option>
+            <option>Gandhinagar</option>
+            <option>Panaji</option>
+            <option>Shimla</option>
+            <option>Chandigarh</option>
+            <option>Thiruvananthapuram</option>
+            <option>Bengaluru</option>
+            <option>Ranchi</option>
+            <option>Bhopal</option>
+            <option>Shillong</option>
+            <option>Mumbai</option>
+            <option>Imphal</option>
+            <option>Bhubaneswar</option>
+            <option>Kohima</option>
+            <option>Jaipur</option>
+            <option>Gangtok</option>
+            <option>Chennai</option>
+            <option>Agartala</option>
+            <option>Kolkata</option>
+            <option>Lucknow</option>
+            <option>Aizwal</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="department">Department</label>
+          <select>
+            <option value="" disabled selected>Select your department</option>
+            <option>Science</option>
+            <option>Commerce</option>
+            <option>Engineering</option>
+            <option>IT</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="course">Course</label>
+          <select>
+            <option value="" disabled selected>Select your course</option>
+            <option>B.Tech Computer Science and Engineering</option>
+            <option>B.Tech CSE (AI & ML)</option>
+            <option>B.Tech Mechanical and Engineering</option>
+            <option>B.Tech IT and Engineering</option>
+            <option>B.Tech Cybersecurity and Engineering</option>
+            <option>B.Tech Robotics and Engineering</option>
+            <option>B.Tech Civil Engineering</option>
+            <option>B.Tech Cloud Computing and Engineering</option>
+            <option>B.Tech Electrical and Engineering</option>
+            <option>BCA</option>
+            <option>B.Sc</option>
+            <option>B.Com</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" [disabled]="!userForm.valid">Apply</button>
+      </form>
+    </div>
+  </div>
+</div>

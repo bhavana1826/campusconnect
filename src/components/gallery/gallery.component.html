@@ -1,0 +1,9 @@
+<h2 class="text-center mt-3 mb-3"> {{ contentService.staticData?.gallery?.title }}</h2>
+<div class="gallery-grid mb-3">
+  <div class="gallery-item" *ngFor="let image of contentService.staticData?.gallery?.images">
+    <img [src]="image.src" [alt]="image.alt">
+    <p class="gallery-label">{{ image.label }}</p>
+  </div>
+</div>
+
+  

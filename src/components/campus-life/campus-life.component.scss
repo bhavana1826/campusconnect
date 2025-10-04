@@ -1,0 +1,50 @@
+.campus-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 600;
+}
+.campus-list {
+  display: flex;
+  gap:1rem;
+  justify-content: center;
+  margin-left: 15rem;
+}
+.campus-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  width: 280px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  transition: transform 0.2s;
+}
+.campus-card:hover {
+  transform: translateY(-4px);
+}
+
+.campus-img {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+.campus-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.campus-info {
+  padding: 1rem;
+}
+.campusinfo-title{
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.campusinfo-paragraph {
+  font-size: 0.9rem;
+  color: #555;
+}

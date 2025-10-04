@@ -1,0 +1,91 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;   
+  top: 0;            
+  z-index: 1000;      
+  background:bisque; 
+  padding: 10px 20px; 
+}
+.brand-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+.brand-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 10px;
+    margin-left: 15px;
+}
+.logo-container {
+    width: 50px;
+    height: 50px;
+    background-color: #0000FF;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+}
+.logo-container svg {
+    width: 70%;
+    height: 70%;
+}
+.text-part {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1;
+    margin-top: 3px;
+}
+.title {
+    font-size: 25px;
+}
+.tagline {
+    font-size: 17px;
+    color: grey;
+    margin: 0;
+}
+.nav-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+    margin-top: 20px;
+}
+.nav-link {
+    font-weight: 600;
+    padding: 6px 12px;
+    transition: all 0.3s;
+}
+.nav-link:hover {
+    color: var(--cc-primary);
+    text-decoration: underline;
+}
+.btn-nav {
+    padding: 8px 16px;
+    border-radius: var(--cc-radius);
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+.contact-btn {
+    border: 2px solid whitesmoke;
+    background-color: rgba(245, 245, 245, 0.432);
+}
+.contact-btn:hover {
+    background-color: #10B981;
+    color: #fff;
+}
+.apply-btn {
+    background-color: var(--cc-primary);
+    color: #fff;
+}
+.apply-btn:hover {
+    opacity: 0.70;
+}

@@ -1,0 +1,135 @@
+
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 40px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  font-family: Arial, sans-serif;
+}
+
+.brand-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-svg {
+  width: 50px;
+  height: 50px;
+  background-color: #0000FF;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-top p {
+  margin: 2px 0 0 0;
+}
+
+.footer-mission {
+  margin: 10px 0;
+  line-height: 1.5em;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social-links a svg {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.social-links a svg:hover {
+  transform: scale(1.2);
+  fill: #1da1f2;
+}
+
+.container {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-quicklinks {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-quicklinks h3 {
+  margin-bottom: 10px;
+}
+
+.footer-popularprograms {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-popularprograms h3 {
+  margin-bottom: 10px;
+}
+
+.footer-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-ul li {
+  margin-bottom: 5px;
+}
+
+.footer-links {
+  color: rgba(255, 255, 255, 0.689);
+  text-decoration: none;
+  font-size: 0.95em;
+  transition: color 0.2s;
+}
+
+.footer-links:hover {
+  color: white;
+}
+
+.footer-contact p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.95em;
+  margin-bottom: 5px;
+}
+
+.footer-contact {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-contact h3 {
+  margin-bottom: 10px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  gap: 10px;
+}
+
+.footer-bottom .left p {
+  display: inline-block;
+}

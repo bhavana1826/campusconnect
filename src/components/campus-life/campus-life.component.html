@@ -1,0 +1,14 @@
+<h2 class="campus-title mt-3">Campus Life</h2>
+<div class="campus-list row mb-3">
+  <div class="col-5" *ngFor="let item of contentService.staticData?.campusLife">
+    <div class="campus-card">
+      <div class="campus-img">
+        <img [src]="item.image" [alt]="item.title">
+      </div>
+      <div class="campus-info">
+        <h3  class="campusinfo-title">{{ item.title }}</h3>
+        <p class="campusinfo-paragraph">{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+</div>

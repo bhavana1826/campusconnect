@@ -1,0 +1,89 @@
+<section class="admissions">
+  <div class="admissions-hero">
+    <img
+      class="admission-hero-img"
+      [src]="'/' + contentService.staticData?.admissions?.heroImage"
+      alt="Campus"
+    />
+    <div class="hero-text">
+      <h2 class="admission-title">{{ contentService.staticData?.admissions?.title }}</h2>
+      <p>{{ contentService.staticData?.admissions?.subtitle }}</p>
+      <button routerLink="/apply" class="btn-apply">Apply Now</button>
+    </div>
+  </div>
+  <div class="eligibility">
+    <h3 class="admission-subheading">Eligibility & Requirements</h3>
+    <ul class="eligibility-list">
+      <li *ngFor="let criteria of contentService.staticData?.admissions?.eligibility">
+        {{ criteria }}
+      </li>
+    </ul>
+  </div>
+  <div class="application-steps">
+    <h3 class="admission-subheading">Application Process</h3>
+    <div class="steps">
+      <div
+        class="step-card"
+        *ngFor="let step of contentService.staticData?.admissions?.steps; let i = index"
+        routerLink="/apply"
+      >
+        <div class="step-number">{{ i + 1 }}</div>
+        <div class="step-content">
+          <h4>{{ step.title }}</h4>
+          <p>{{ step.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="important-dates">
+    <h3 class="admission-subheading">Important Dates</h3>
+    <table>
+      <tr *ngFor="let date of contentService.staticData?.admissions?.dates">
+        <td class="table-data">{{ date.event }}</td>
+        <td class="table-data">{{ date.date }}</td>
+      </tr>
+    </table>
+  </div>
+  <div class="programs-fees">
+    <h3 class="admission-subheading">Programs & Fees</h3>
+    <div class="row">
+      <div
+        class="col-md-3 col-sm-6 mb-4"
+        *ngFor="let program of contentService.staticData?.admissions?.programs"
+      >
+        <div class="program-card p-3 h-100 text-center border rounded">
+          <h4>{{ program.name }}</h4>
+          <p>Duration: {{ program.duration }}</p>
+          <p>Fees: {{ program.fees }}</p>
+          <p>{{ program.summary }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scholarships">
+    <h3 class="admission-subheading">Scholarships & Financial Aid</h3>
+    <ul class="scholarships-list">
+      <li *ngFor="let scholarship of contentService.staticData?.admissions?.scholarships">
+        {{ scholarship }}
+      </li>
+    </ul>
+  </div>
+  <div class="faq">
+    <h3 class="admission-subheading">Admissions FAQ</h3>
+    <div
+      class="faq-item"
+      *ngFor="let faq of contentService.staticData?.admissions?.faq; let i = index"
+    >
+      <button class="faq-question" (click)="faq.open = !faq.open">
+        {{ faq.question }}
+        <span class="faq-span" [class.rotate]="faq.open">▼</span>
+      </button>
+      <div class="faq-answer" *ngIf="faq.open">
+        <p>{{ faq.answer }}</p>
+      </div>
+    </div>
+  </div>
+  <div class="admissions-btn">
+    <button routerLink="/apply" class="btn-apply">Apply Now</button>
+  </div>
+</section>

@@ -1,0 +1,101 @@
+
+.programs-section {
+  background-color: #f3f4f6;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.programs-title {
+  font-size: 3rem;
+  margin-bottom: 2.5rem;
+}
+
+.programs-tagline {
+  font-size: 1.5rem;
+  color: grey;
+  line-height: 1.4;
+}
+
+.card {
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
+  }
+}
+
+.category {
+  display: flex;
+}
+
+.badge-1 {
+  color: darkblue;
+  background-color: lightblue;
+  border-radius: 8px;
+}
+
+.badge-2 {
+  color: darkgreen;
+  background-color: lightgreen;
+  border-radius: 8px;
+}
+
+.badge-3 {
+  color: rgba(128, 0, 128, 0.995);
+  background-color: rgba(128, 0, 128, 0.555);
+  border-radius: 8px;
+}
+
+.card-body .text-muted {
+  font-size: 0.8rem;
+  display: flex;
+}
+
+.card-body .card-title {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+
+  .card:hover & {
+    color: #0d6efd;
+  }
+}
+
+.card-body .card-text {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.card-body .badge {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.card-body .btn {
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.learnmore-button:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.learnmore-button {
+  border-radius: 8px;
+  width: 20rem;
+  height: 40px;
+  background-color: beige;
+}

@@ -1,0 +1,616 @@
+{
+   "brand": { 
+    "name": "CampusConnect",
+    "tagline": "Learn, Grow, Thrive" 
+},
+"navLinks":[
+   
+    {"label":"About","path":"About"},
+    {"label":"Programs","path":"programs"},
+    {"label":"Admissions","path":"admissions"},
+    {"label":"Events","path":"events"},
+    {"label":"Gallery","path":"gallery"},
+    {"label":"Faculty","path":"faculty"},
+    {"label":"CampusLife","path":"campuslife"},
+    {"label":"FAQ","path":"faq"}
+],
+"navButtons":[
+     {"label":"Contact Us","path":"contact","type":"contact"},
+       {"label":"Apply Now","path":"apply","type":"apply"} 
+],
+"hero": {
+    "backgroundimage": "/background-image.jpg",
+    "buttons": [
+      { "label": "Explore Programs", "path": "programs", "type": "primary" },
+      { "label": "Contact Us", "path": "contact", "type": "secondary" }
+    ],
+    "stats": [
+      { "value": "5000+", "label": "Happy Students", "icon":"student"},
+      { "value": "85%", "label": "Placement Rate","icon":"trophy" },
+      { "value": "25+", "label": "Programs Offered","icon":"book" }
+    ]
+  },
+  "section":{
+      "heading": "Why Choose CampusConnect?"
+  },
+  
+  "highlights": [
+    {
+      "icons": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z'></path><path d='M22 10v6'></path><path d='M6 12.5V16a6 3 0 0 0 12 0v-3.5'></path></svg>",
+      "title": "Quality Education",
+      "description": "Comprehensive curriculum designed by industry experts with hands-on learning experiences and modern teaching methodologies."
+    },
+    {
+      "icons": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'></path><circle cx='9' cy='7' r='4'></circle><path d='M22 21v-2a4 4 0 0 0-3-3.87'></path><path d='M16 3.13a4 4 0 0 1 0 7.75'></path></svg>",
+      "title": "Vibrant Campus",
+      "description": "Active student community with 50+ clubs, cultural events, sports facilities, and networking opportunities for holistic development."
+    },
+    {
+      "icons": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16'></path><rect width='20' height='14' x='2' y='6' rx='2'></rect></svg>",
+      "title": "Career Support",
+      "description": "Dedicated placement cell with 85% success rate, industry partnerships, internship programs, and career guidance services."
+    }
+  ],
+  "programs": {
+    "title": "Our Programs"
+  },
+ 
+  "availablePrograms": [
+    {
+      "category": "Science",
+      "categoryColor": "blue",
+      "duration": "3 Years",
+      "title": "B.Sc. Computer Science",
+      "description": "Foundations in algorithms, data structures, and software engineering with hands-on programming experience.",
+      "careers": ["Software Developer", "Data Analyst", "QA Engineer", "+1 more"],
+      "link": "/programs"
+    },
+    {
+      "category": "Commerce",
+      "categoryColor": "green",
+      "duration": "3 Years",
+      "title": "B.Com",
+      "description": "Comprehensive understanding of accounting, finance, and business operations in the modern economy.",
+      "careers": ["Accountant", "Finance Associate", "Business Analyst", "+1 more"],
+      "link": "programs"
+    },
+    {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E. Mechanical Engineering",
+      "description": "Design, analysis, and manufacturing of mechanical systems with emphasis on innovation and sustainability.",
+      "careers": ["Mechanical Engineer", "Design Engineer", "Production Engineer", "+1 more"],
+      "link": "programs"
+    },
+    {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E. Electronics & Communication",
+      "description": "Electronics, communication systems, and signal processing with focus on emerging technologies.",
+      "careers": ["Electronics Engineer", "Communication Engineer", "Embedded Systems Developer", "+1 more"],
+      "link": "programs"
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "CampusConnect provided me with strong technical foundations and<br> practical experience. The faculty support and <br>industry connections helped me land my dream job.",
+      "name": "Renu Sri",
+      "position": "Software Engineer at Terralogic",
+      "course": "B.Sc. Computer Science",
+      "year": 2023,
+      "image": "/user-3.jpg.jpg?w=150&h=150&fit=crop&crop=face"
+    },
+    {
+      "text":"The hands-on approach and modern labs at CampusConnect<br> prepared me well for real-world engineering challenges.<br> Grateful for the excellent mentorship.",
+      "name": "Lalu Prasad",
+      "position": "Mechanical Engineer at Mahindra",
+      "course": "B.E. Mechanical Engineering",
+      "year": 2022,
+      "image": "/user-2.jpg.jpg?w=150&h=150&fit=crop&crop=face"
+    },
+     {
+      "text":"The business program at CampusConnect combines theory <br> with practical experience. The internship opportunities <br> and industry exposure were invaluable.",
+      "name": "Poorvika Krishav",
+      "position": "Mechanical Engineer at Microsoft",
+      "course": "B.E. Mechanical Engineering",
+      "year": 2022,
+      "image": "/user-1.jpg.jpg?w=150&h=150&fit=crop&crop=face"
+    }
+  ],
+  "site": {
+    "heading": "Ready to Start Your Journey?",
+    "buttons": [
+      { "text": "Visit Our Campus", "link": "/contact", "class": "btn-primary" },
+      { "text": "Apply Now", "link": "/admissions", "class": "btn-secondary" }
+    ],
+    "contacts": [
+      { "type": "phone", "value": " +91 99945 56565" },
+      { "type": "email", "value": "info@campusconnect.edu" }
+    ]
+  },
+  "footer": {
+    "brand": {
+      "title": "CampusConnect",
+      "tagline": "Learn, Grow, Thrive",
+      "socialLinks": [
+        { "name": "Facebook", "url": "https://facebook.com/campusconnect", "icon": "facebook" },
+        { "name": "Instagram", "url": "https://instagram.com/campusconnect", "icon": "instagram" },
+        { "name": "YouTube", "url": "https://youtube.com/campusconnect", "icon": "youtube" },
+        { "name": "LinkedIn", "url": "https://linkedin.com/school/campusconnect", "icon": "linkedin" }
+      ]
+    },
+    "quickLinks": [
+      { "label": "Home", "path": "" },
+      { "label": "About", "path": "About" },
+      { "label": "Programs", "path": "programs" },
+      { "label": "Admissions", "path": "admissions" },
+      { "label": "Events", "path": "events" }
+    ],
+    "popularPrograms": [
+      { "label": "Computer Science", "path": "programs" },
+      { "label": "Mechanical Engineering", "path": "programs" },
+      { "label": "Electronics & Communication", "path": "programs" },
+      { "label": "Commerce", "path": "/programs" },
+      { "label": "Business Administration", "path": "programs" }
+    ],
+    "contact": {
+      "address": "123 Knowledge Avenue, Learning City, India",
+      "phone": "+91 9876543210",
+      "email": "info@campusconnect.edu"
+    },
+    "bottomBar": {
+      "copyright": "© 2025 CampusConnect. All rights reserved.",
+      "links": [
+        { "label": "Privacy Policy", "url": "/privacy-policy" },
+        { "label": "Terms of Service", "url": "/terms-of-service" }
+      ],
+      "accreditation": "UGC & AICTE"
+    }
+  },
+  "mission":{
+   "title":"About Us", 
+  "mission": "At CampusConnect, our mission is to <br> provide accessible, high-quality education <br> that nurtures intellectual curiosity,<br> professional skills, and social respon-<br>sibility. We empower students to becom-<br>e innovators, leaders, and lifelong learners <br> in a global society.",
+  "vision": "We envision a vibrant academic <br> community recognized for excellence in <br> teaching, research, and holistic student <br> development. CampusConnect will <br> be a hub where knowledge meets <br> opportunity, inspiring graduates to a <br> shape a better future.",
+  "milestones": [
+    {
+      "year": "2005",
+      "title": "Foundation",
+      "description": "CampusConnect <br> was established <br> to bridge traditional <br> academics with <br> modern career <br> needs."
+    },
+    {
+      "year": "2010",
+      "title": "Program <br> Expansion",
+      "description": "Introduced Science.<br> Commerce, and <br> Arts programs,<br> Upgraded labs <br> and library."
+    },
+    {
+      "year": "2015",
+      "title": "NAAC <br> Accreditation",
+      "description": "Achieved NAAC.<br>ACgrade, offinning <br> academic and <br> infrastructure <br> quality."
+    },
+    {
+      "year": "2018",
+      "title": "National <br> Recognition",
+      "description": "Ranked among the <br> Top 80 Emerging <br> Colleges in India by <br> Education World."
+    }
+  ],
+  "accreditations": [
+    "NAAC Accredited – Grade A",
+    "AICTE Approved" ,
+    "UGC Recognized",
+    "Member Association of Indian Universities (AIU)"
+  ],
+  "rankings": [
+    "Top 100 Colleges in South India (2024, India Today)",
+    "Top 50 Emerging Colleges (2018, Education World)"
+  ],
+  "kpis": [
+    { "label": "Students Enrolled", "value": 5000, "suffix": "+" },
+    { "label": "Faculty Members", "value": 220, "suffix": "+" },
+    { "label": "Programs Offered", "value": 45, "suffix": "+" },
+    { "label": "Placement Rate (2024)", "value": 92, "suffix": "%" }
+  ]
+},
+"programsOffered":[
+    {
+      "category": "Science",
+      "categoryColor": "blue",
+      "duration": "3 Years",
+      "title": "B.Sc. Computer Science",
+      "description": "Foundations in algorithms, data structures, and software engineering with hands-on programming experience.",
+      "careers": ["Software Developer", "Data Analyst", "QA Engineer", "+1 more"],
+      "link":"/apply"
+    },
+    {
+      "category": "Science",
+      "categoryColor": "blue",
+      "duration": "3 Years",
+      "title": "Bachlor's Of Computer Applications(BCA)",
+      "description": "Foundations in algorithms, data structures, and software engineering with hands-on programming experience.",
+      "careers": ["Software Developer", "Cyber Analyst", "Web Developer", "+1 more"],
+      "link":"/apply"
+    },
+    {
+      "category": "Commerce",
+      "categoryColor": "green",
+      "duration": "3 Years",
+      "title": "B.Com",
+      "description": "Comprehensive understanding of accounting, finance, and business operations in the modern economy.",
+      "careers": ["Accountant", "Finance Associate", "Business Analyst", "+1 more"],
+      "link":"/apply"
+    },
+    {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E. Mechanical Engineering",
+      "description": "Design, analysis, and manufacturing of mechanical systems with emphasis on innovation and sustainability.",
+      "careers": ["Mechanical Engineer", "Design Engineer", "Production Engineer", "+1 more"],
+      "link":"/apply"
+    },
+    {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E. Electronics & Communication",
+      "description": "Electronics, communication systems, and signal processing with focus on emerging technologies.",
+      "careers": ["Electronics Engineer", "Communication Engineer", "Embedded Systems Developer", "+1 more"],
+      "link":"/apply"
+    },
+     {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "3 Years",
+      "title": "B.E. Information Technology(IT)",
+      "description": "Electronics, communication systems, and signal processing with focus on emerging technologies.",
+      "careers": ["Electronics Engineer", "Communication Engineer", "Embedded Systems Developer", "+1 more"],
+      "link":"/apply"
+    },
+    {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E. Computer Science",
+      "description": "algorithms,software developmentand theoritical foundation of computing.",
+      "careers": ["Video game developer ", "software engineer", "IT project manager", "+1 more"],
+      "link":"/apply"
+    },
+    {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E.Cybersecurity",
+      "description": "Focuses on protecting computer systems, networks, and data from theft, damage, or unauthorized access.",
+      "careers": ["Security Architect ", "Security Engineer", "Security Analyst", "+1 more"],
+      "link": "/apply"
+    },
+      {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E.Artificial Intelligence",
+      "description": "Explores the creation of intelligent agents and systems that can learn, reason, and act autonomously.",
+      "careers": ["AI Engineer", "Machine Learning", "Cloud engineer", "+1 more"],
+      "link": "/apply"
+    },
+      {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E.cloud Computing",
+      "description": "Teaches the principles of delivering computing services—including servers, storage, databases, networking, software, analytics,intelligence—over the Internet. ",
+      "careers": ["Cloud Architect ", "Network engineer", "Cloud Administrator", "+1 more"],
+      "link":"/apply"
+    },
+      {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E.Civil Engineering",
+      "description": "Focuses on the design and construction of infrastructure like roads, bridges, and buildings.",
+      "careers": ["Structural Engineer", "Construction Manager", "Environment Engineer", "+1 more"],
+      "link":"/apply"
+    },
+    {
+      "category": "Engineering",
+      "categoryColor": "purple",
+      "duration": "4 Years",
+      "title": "B.E.Robotics Engineer",
+      "description": " it encompassing the design,construction,programming of robots—machines with autonomous or semi-autonomous capabilities to perform tasks.",
+      "careers": ["Automation Engineer", "Control System Engineer", "Robotics Technician", "+1 more"],
+      "link": "/apply"
+    }
+  ],
+  
+  "admissions": {
+    "heroImage": "campus-students.jpg",
+    "title": "Start Your Journey with CampusConnect",
+    "subtitle": "Empowering students to achieve excellence through education.",
+    "eligibility": [
+      "Science (BCA, BSc): Minimum 60% in 12th with Mathematics.",
+      "Commerce: Minimum 55% in 12th (any stream).",
+      "Engineering (CS, IT): Minimum 65% in 12th with Physics, Chemistry, and Mathematics.",
+      "Lateral Entry: Diploma holders can apply directly to 2nd year."
+    ],
+    "steps": [
+      { "title": "Fill Out Online Form", "description": "Complete the admission form online with your details." },
+      { "title": "Submit Documents", "description": "Upload mark sheets, ID proof, and other required documents." },
+      { "title": "Entrance Test / Interview", "description": "Appear for the entrance test or interview (if applicable)." },
+      { "title": "Fee Payment", "description": "Pay the admission fee to confirm your seat." }
+    ],
+    "dates": [
+      { "event": "Applications Open", "date": "March 1, 2025" },
+      { "event": "Last Date to Apply", "date": "June 15, 2025" },
+      { "event": "Entrance Exam", "date": "June 25, 2025" },
+      { "event": "Results Announced", "date": "July 5, 2025" }
+    ],
+    "programs": [
+      { "name": "BCA (Bachelor of Computer Applications)", "duration": "3 Years", "fees": "₹50,000 / year", "summary": "Computer science, programming, and IT fundamentals." },
+      { "name": "BSc (Science)", "duration": "3 Years", "fees": "₹45,000 / year", "summary": "Covers Physics, Chemistry, and Mathematics." },
+      { "name": "B.Com (Commerce)", "duration": "3 Years", "fees": "₹40,000 / year", "summary": "Accounting, finance, and business operations." },
+      { "name": "B.Tech (CSE)", "duration": "4 Years", "fees": "₹90,000 / year", "summary": "Specialization in software development, AI, and cloud computing." },
+      { "name": "B.Tech (IT)", "duration": "4 Years", "fees": "₹85,000 / year", "summary": "Focuses on networking, data systems, and information security." },
+      { "name": "B.Tech (Mechanical)", "duration": "4 Years", "fees": "₹95,000 / year", "summary": "Researcher in Robotics,Automation with several published papers." },
+      { "name": "B.Tech (AI)", "duration": "4 Years", "fees": "₹1,00,000 / year", "summary": "Research on networking, data systems, and information security." },
+      { "name": "B.Tech (civil)", "duration": "4 Years", "fees": "₹85,000 / year", "summary": "Focuses on Structural Engineer,Construction Manager,Environment Engineer,design." },
+      { "name": "B.Tech (Robotics)", "duration": "4 Years", "fees": "₹2,00,000 / year", "summary": "Research on Automation EngineerControl System,EngineerRobotics Technician." },
+      { "name": "B.Tech (CloudComputing)", "duration": "4 Years", "fees": "₹85,000 / year", "summary": "Focuses on Cloud Engineering,Cloud Architect,Cloud Administrator." },
+      { "name": "B.Tech (CyberSecurity)", "duration": "4 Years", "fees": "₹1,00,000 / year", "summary": "Focuses on computer systems,networks." },
+      { "name": "B.Tech (Electronics)", "duration": "4 Years", "fees": "₹85,000 / year", "summary": "Focuses on Electronics, communication systems." }
+    ],
+    "scholarships": [
+      "Merit-based scholarships for students scoring 90% and above.",
+      "Sports scholarships for national/state-level players.",
+      "Financial aid for economically weaker sections.",
+      "Special scholarships for female students in STEM programs."
+    ],
+    "faq": [
+      { "question": "When do admissions start?", "answer": "Admissions start from March 1, 2025." },
+      { "question": "Is there an entrance exam?", "answer": "Yes, for Engineering programs an entrance exam is mandatory." },
+      { "question": "Can I apply online?", "answer": "Yes, the application form is available online." },
+      { "question": "Are scholarships available?", "answer": "Yes, scholarships are offered based on merit, sports, and financial need." },
+      { "question": "What is the application fee?", "answer": "The application fee is ₹500, payable online." },
+      { "question": "Can international students apply?", "answer": "Yes, international students are welcome with valid documents." }
+    ]
+  },
+"events": [
+  {
+    "id": "event1",
+    "title": "Science Workshop",
+    "date": "2025-10-10",
+    "time": "10:00 AM - 1:00 PM",
+    "category": "Workshop",
+    "description": "Hands-on experiments and lab activities.",
+    "image": "/event-1.png",
+    "registrationLink": "/contact"
+  },
+  {
+    "id": "event2",
+    "title": "Cultural Fest",
+    "date": "2025-11-05",
+    "time": "4:00 PM - 9:00 PM",
+    "category": "Cultural",
+    "description": "Music, dance, and theater performances.",
+    "image": "/event-2.jpg",
+    "registrationLink": "/contact"
+  },
+  {
+    "id": "event3",
+    "title": "Sports Meet",
+    "date": "2025-12-15",
+    "time": "8:00 AM - 5:00 PM",
+    "category": "Sports",
+    "description": "college sports competitions.",
+    "image": "/events-3.jpg",
+    "registrationLink": "/contact"
+  }
+],
+  "gallery": {
+  "title":"We are offering innovative labs,practical experience,gruop discussions.",
+  "images": [
+    { "src": "gallery-1.jpg", "alt": "Campus View 1", "label": "Group discussions" },
+    { "src": "gallery-2.jpg", "alt": "Campus View 2", "label": "Group discussions" },
+    { "src": "gallery-3.jpg", "alt": "Campus View 3", "label": "Robotics" },
+    { "src": "gallery-4.webp", "alt": "Campus View 4", "label": "Commerce" },
+    { "src": "gallery-5.jpg", "alt": "Campus View 5", "label": "Mechanical Engineering" },
+    { "src": "gallery-6.jpg", "alt": "Campus View 6", "label": "Electronics & Communication" },
+    { "src": "gallery-7.webp", "alt": "Campus View 7", "label": "IT" },
+    { "src": "gallery-8.jpg", "alt": "Campus View 8", "label": "BSC computers" },
+    { "src": "gallery-9.webp", "alt": "Campus View 9", "label": "Cloud technology" },
+    { "src": "gallery-10.jpg", "alt": "Campus View 10", "label": "AI" },
+    { "src": "gallery-11.jpg", "alt": "Campus View 11", "label": "Cyber technology" },
+    { "src": "gallery-12.jpg", "alt": "Campus View 12", "label": "Civil Engineering" },
+    { "src": "gallery-13.jpg", "alt": "Campus View 13", "label": "Robotics" },
+    { "src": "gallery-14.webp", "alt": "Campus View 14", "label": "Computer Science" },
+    { "src": "gallery-15.jpg", "alt": "Campus View 15", "label": "Commerce" }
+  ]
+},
+  "faculty": [
+  {
+    "name": "Dr. Siva Subramaniyan",
+    "designation": "Professor & Head of Computer Science",
+    "qualification": "Ph.D. in Artificial Intelligence",
+    "image": "/faculty-1.jpg",
+    "bio": "Specializes in AI, ML,Data Science with 15+ years of experience.",
+    "department": "Engineering",
+    "stream": "CS"
+  },
+  {
+    "name": "Dr.Sangeetha",
+    "designation": "Professor of Information Technology",
+    "qualification": "Ph.D. in Cybersecurity",
+    "image": "/faculty-2.jpg",
+    "bio": "Expert in Cybersecurity and Networks with industry consulting experience.",
+    "department": "Engineering",
+    "stream": "IT"
+  },
+  {
+    "name": "Prof. Sravya",
+    "designation": "Associate Professor of Commerce",
+    "qualification": "M.Com, NET",
+    "image": "/faculty-3.jpg",
+    "bio": "Expert in Accounting and Finance with a focus on business strategy.",
+    "department": "Commerce",
+    "stream": "B.Com"
+  },
+  {
+    "name": "Dr.Tejaswini",
+    "designation": "Assistant Professor of Mechanical Engineering",
+    "qualification": "Ph.D. in Robotics",
+    "image": "/faculty-4.jpg",
+    "bio": "Researcher in Robotics,Automation with several published papers.",
+    "department": "Engineering",
+    "stream": "Mechanical"
+  },
+  {
+    "name": "Dr.Lalu Prasad",
+    "designation": "Professor & head of Computer Applications",
+    "qualification": "Ph.D. in Data Analytics",
+    "image": "/faculty-5.jpg",
+    "bio": "Specializes in Data Analytics and Cloud Computing.",
+    "department": "Science",
+    "stream": "BCA"
+  },
+  {
+    "name": "Prof. Sunandha",
+    "designation": "Assistant Professor of Computer Science (B.Sc.)",
+    "qualification": "M.Sc. in Computer Science",
+    "image": "/faculty-6.jpg",
+    "bio": "Passionate about teaching programming,databases.",
+    "department": "Science",
+    "stream": "B.Sc"
+  },
+  {
+    "name": "Prof.Venu Priya",
+    "designation": "Assistant Professor of Electronics and Communication.",
+    "qualification": "M.Sc. in Electronics and Communication.",
+    "image": "/faculty-7.jpg",
+    "bio": "Passionate about teaching Electronics, communication systems.",
+    "department": "Engineering",
+    "stream": "Electrical"
+  },
+  {
+    "name": "Prof. Bhavana",
+    "designation": "Assistant Professor of Cybersecurity.",
+    "qualification": "Ph.D. in Computer Science.",
+    "image": "/faculty-8.jpg",
+    "bio": "Passionate about teaching computer systems,networks.",
+    "department": "Engineering",
+    "stream": "Cybersecurity"
+  },
+   {
+    "name": "Prof.Likhitha",
+    "designation": "Assistant Professor & head  of Artificial Intelligence.",
+    "qualification": "Ph.D. in Artificial Intelligence & Machine Learning.",
+    "image": "/faculty-9.jpg",
+    "bio": "Passionate about teaching AI Engineer,Machine Learning.",
+    "department": "Engineering",
+    "stream": "Artificial Intelligence"
+  },
+   {
+    "name": "Prof.Pardu Latha",
+    "designation": "Assistant Professor of Cloud Engineering.",
+    "qualification": "Ph.D. in Computer Science.",
+    "image": "/faculty-10.jpg",
+    "bio": "Passionate about teaching Cloud Engineering,Cloud Architect,Cloud Administrator.",
+    "department": "Engineering",
+    "stream": "Cloud Engineering"
+  },
+  {
+    "name": "Prof. Keerthi Priya",
+    "designation": "Assistant Professor & head of Civil Engineering.",
+    "qualification": "Ph.D. in Civil Engineering.",
+    "image": "/faculty-11.jpg",
+    "bio": "Passionate about teaching Structural Engineer,Construction Manager,Environment Engineer,design",
+    "department": "Engineering",
+    "stream": "Civil Engineering"
+  },
+  {
+    "name": "Prof. Venu",
+    "designation": "Assistant Professor & head of Robotic Engineering.",
+    "qualification": "Ph.D. in Computer Science & Robotics.",
+    "image": "/faculty-12.jpg",
+    "bio": "Passionate about teaching Automation EngineerControl System,EngineerRobotics Technician",
+    "department": "Engineering",
+    "stream": "Robotic Engineering"
+  }
+],
+  "campusLife": [
+  {
+    "title": "Library",
+    "description": "A modern library with 20,000+ books, journals, and digital resources.",
+    "image":"/campus-life.jpg"
+  },
+  {
+    "title": "Hostel",
+    "description": "Separate hostels for boys and girls with Wi-Fi and study halls.",
+    "image": "/college-hostel.jpg"
+  },
+  {
+    "title": "Sports",
+    "description": "Facilities for cricket, football, basketball, indoor games, and gym.",
+    "image": "/sports.jpg"
+  },
+  {
+    "title": "Cafeteria",
+    "description": "Healthy and hygienic meals served in a student-friendly atmosphere.",
+    "image": "/cafeteria.jpg"
+  }
+],
+  "faq": [
+  {
+    "question": "What is the admission process?",
+    "answer": "Students can apply online via our official website. Selection is based on merit and entrance exams where applicable."
+  },
+  {
+    "question": "What are the hostel facilities?",
+    "answer": "Separate hostels for boys and girls with Wi-Fi, 24/7 security, and mess facilities."
+  },
+  {
+    "question": "Does the college provide scholarships?",
+    "answer": "Yes, scholarships are offered based on merit and financial need."
+  },
+  {
+    "question": "Can I do internships during my course?",
+    "answer": "Yes, we have tie-ups with industries and encourage students to take internships every year."
+  },
+  {
+    "question": "What extracurricular activities are available?",
+    "answer": "We offer clubs for sports, music, drama, debate, robotics, and cultural events throughout the year."
+  },
+  {
+    "question": "Are there any industry partnerships?",
+    "answer": "Yes, the college has collaborations with top companies for projects, internships, and placements."
+  },
+  {
+    "question": "How can I apply for campus placements?",
+    "answer": "Placement registration happens during the final year, and students are guided by our career services team."
+  },
+  {
+    "question": "Is there medical support on campus?",
+    "answer": "Yes, we have a health center with qualified medical staff available during college hours."
+  },
+  {
+    "question": "Can I transfer credits from another college?",
+    "answer": "Credit transfers are evaluated on a case-by-case basis, following college academic policies."
+  },
+  {
+    "question": "What is the student-to-faculty ratio?",
+    "answer": "The average student-to-faculty ratio is 20:1 to ensure personalized attention."
+  }
+],
+"contact": {
+  "title":"Contact US",
+  "description":"We’d love to hear from you! Get in touch with CampusConnect.",
+  "address": "123 Knowledge Avenue, Learning City, India",
+  "phone": "+91 9876543210",
+  "email": "admissions@campusconnect.edu"
+},
+"applynow":{
+  "title":"Applications Closing Soon | Apply Now",
+  "description":" Begin your Career at the university ranked 48 amongst top universities of <br> India by NIRF 2025Ranking with consistently high placements records and <br> Highest package of Rs.61.99 Lacs atAtlassian"
+}
+}
+
+
